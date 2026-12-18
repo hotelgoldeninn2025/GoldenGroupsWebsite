@@ -51,7 +51,7 @@ export const properties: Property[] = [
     blurb: "",
     address: "Jayanagar",
     phone: "+91 80888 56539",
-    whatsapp: "8088856539",
+    whatsapp: "918088856539",
     email: "hotelgoldeninn2025@gmail.com",
     mapUrl: "https://maps.app.goo.gl/13CzJuLjtJ8UaCDv5",
   },
