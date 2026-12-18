@@ -533,3 +533,76 @@ html.seen .intro { display: none; }
   .rev-marquee { overflow-x: auto; }
   .btn, .loc-card, .offer-card, .contact-item { transition: none; }
 }
+
+@media (max-width: 640px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  * {
+    min-width: 0;
+  }
+}
+@media (max-width: 640px) {
+  .booking {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .bk-field {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .bk-field input,
+  .bk-field select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .bk-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .bk-actions .btn {
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    box-sizing: border-box;
+  }
+
+  .bk-bottom {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (max-width: 640px) {
+  .btn {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+  }
+
+  .hero-cta,
+  .loc-actions,
+  .contact-actions {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+}
